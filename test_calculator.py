@@ -22,7 +22,7 @@ class TestInvoiceCalculator(unittest.TestCase):
     def test_generate_total(self):
         self.assertEqual(generate_total(self.items, 0.1), 126.5)
     def test_zero_tax(self):
-        self.assertEqual(generate_total(self.items, 0.0) 115.0)
+        self.assertEqual(generate_total(self.items, 0.0), 115.0)
 
 
 if __name__ == "__main__":
